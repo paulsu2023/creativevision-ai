@@ -1,0 +1,8 @@
+{
+  "name": "Copy of 场景+AI主图",
+  "description": "专为泳装品牌和设计师打造的 AI 视觉工作室。提供泳装垂直领域的关键词库与专业提示词优化，助力品牌快速生成高审美的商业大片。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
